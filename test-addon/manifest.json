@@ -1,0 +1,16 @@
+{
+  "id": "com.escreverultra.powermovieplayer.publicdomain",
+  "version": "1.0.0",
+  "name": "Public Domain Test",
+  "description": "Test add-on for Power Movie Player reviewers: direct streams of public domain films hosted by the Internet Archive.",
+  "resources": [
+    "stream"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": []
+}
